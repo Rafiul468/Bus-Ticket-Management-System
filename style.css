@@ -1,5 +1,3 @@
-
-
 * {
     margin: 0;
     padding: 0;
@@ -23,7 +21,6 @@ body {
     margin: auto;
 }
 
-/* Navbar */
 .navbar {
     padding: 20px 0;
     border-bottom: 1px solid #e5e7eb;
@@ -47,7 +44,6 @@ body {
     color: #334155;
 }
 
-/* Hero */
 .hero {
     background: #f1f6ff;
     padding: 90px 0;
@@ -96,7 +92,6 @@ body {
     text-decoration: none;
 }
 
-/* Sections */
 .preview,
 .overview,
 .features,
@@ -127,7 +122,6 @@ h2 {
     color: #64748b;
 }
 
-/* Screenshots */
 .screenshot-card {
     margin-bottom: 35px;
 }
@@ -144,7 +138,6 @@ h2 {
     border-radius: 12px;
 }
 
-/* Features */
 .features {
     background: #f8fafc;
 }
@@ -176,13 +169,11 @@ h2 {
     color: #64748b;
 }
 
-/* Project Link */
 .project-link {
     background: #eff6ff;
     text-align: center;
 }
 
-/* Footer */
 footer {
     background: #0f172a;
     color: white;
@@ -190,7 +181,6 @@ footer {
     padding: 25px;
 }
 
-/* Responsive */
 @media (max-width: 600px) {
     .hero h1 {
         font-size: 32px;
